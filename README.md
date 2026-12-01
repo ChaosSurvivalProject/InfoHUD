@@ -8,6 +8,16 @@
 
 ---
 
+> # ⛔ 已停更 / DEPRECATED
+>
+> **本仓库已停止更新，不再接受新功能与缺陷修复。** 所有功能已重写并合并至 **[StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)**（v1.5.0 起）。
+>
+> 在 StarRealm 中，InfoHUD 从「服务端 ActionBar/BossBar 插件」升级为 **Fabric 客户端精修 HUD**：统一布局引擎（锚点/优先级/冲突检测，叠加层不再打架）、动画仲裁器（同组通知互斥抢占）、半透明信息面板/罗盘/聊天/状态栏，以及服务端权威下发的阵营/技能/成就/红名联动数据。原插件的算法（时钟/历法/罗盘/血条）已移植为纯 Java 可单测领域层。
+>
+> 请前往 [StarRealm Releases](https://github.com/ChaosSurvivalProject/StarRealm/releases) 下载最新版本。安装前请阅读 [HUD 文档](https://github.com/ChaosSurvivalProject/StarRealm/blob/main/docs/HUD.md)。
+
+---
+
 # InfoHUD
 
 <p align="center">
